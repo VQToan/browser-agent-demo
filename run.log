@@ -1,0 +1,16 @@
+{
+ "steps": 11,
+ "log": [
+  "observe · \"Swag Labs\" /\n3 inputs [text:Username, password:Password, submit:login-button] · 0 buttons",
+  "decide · 3 inputs, one is a password field -> this is a login screen",
+  "act · typing username into the field whose placeholder says Username",
+  "act · typing password into the masked field",
+  "observe · login accepted -> \"/inventory.html\" now exposes 25 buttons",
+  "observe · 6 \"Add to cart\" buttons found by accessible name (no CSS selectors)",
+  "act · clicked 2 of them, cart badge now reads 2 -> state changed as intended",
+  "verify · cart contains 2 line items, page says \"Open Menu Swag Labs 2 Your Cart QTYDescr…\"",
+  "observe · checkout form has 4 inputs [text:First Name, text:Last Name, text:Zip/Postal Code, submit:continue]",
+  "act · filled all three fields by placeholder, nothing hardcoded to this page's IDs",
+  "done · \"Thank you for your order!\" - flow completed unattended, 10 decisions logged"
+ ]
+}
